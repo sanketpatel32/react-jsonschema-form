@@ -17367,23 +17367,6 @@ exports[`object fields > pure anyOf union, with no frame of its own beside the o
   margin-bottom: 16px;
 }
 
-.emotion-2::after {
-  box-sizing: content-box;
-  content: attr(data-label);
-  -webkit-flex-shrink: 0;
-  -ms-flex-negative: 0;
-  flex-shrink: 0;
-  height: 0;
-  overflow: hidden;
-  padding-left: 12px;
-  padding-right: 12px;
-  visibility: hidden;
-  white-space: nowrap;
-  width: -webkit-max-content;
-  width: -moz-max-content;
-  width: max-content;
-}
-
 .emotion-3 {
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -17398,6 +17381,23 @@ exports[`object fields > pure anyOf union, with no frame of its own beside the o
   margin: 0;
   border: 0;
   vertical-align: top;
+}
+
+.emotion-3::after {
+  box-sizing: content-box;
+  content: attr(data-rjsf-select-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 12px;
+  padding-right: 12px;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
 }
 
 .emotion-4 {
@@ -17835,6 +17835,22 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-6:focus::-ms-input-p
   margin-bottom: 10px;
 }
 
+.emotion-19 {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  vertical-align: top;
+}
+
 .emotion-20 {
   color: rgba(0, 0, 0, 0.6);
   font-family: "Roboto","Helvetica","Arial",sans-serif;
@@ -18128,10 +18144,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-22:focus::-ms-input-
         >
           <div
             class="MuiFormControl-root MuiFormControl-fullWidth emotion-2"
-            data-label="Pet"
           >
             <div
               class="MuiFormControl-root MuiTextField-root emotion-3"
+              data-rjsf-select-label="Pet"
             >
               <div
                 class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-4"
@@ -18230,7 +18246,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-22:focus::-ms-input-
                         class="MuiFormControl-root MuiFormControl-fullWidth emotion-0"
                       >
                         <div
-                          class="MuiFormControl-root MuiTextField-root emotion-3"
+                          class="MuiFormControl-root MuiTextField-root emotion-19"
                         >
                           <label
                             class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined emotion-20"

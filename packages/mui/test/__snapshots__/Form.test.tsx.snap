@@ -13192,23 +13192,6 @@ exports[`select widget from a nested oneOf of constants without a type 1`] = `
   margin-bottom: 16px;
 }
 
-.emotion-6::after {
-  box-sizing: content-box;
-  content: attr(data-label);
-  -webkit-flex-shrink: 0;
-  -ms-flex-negative: 0;
-  flex-shrink: 0;
-  height: 0;
-  overflow: hidden;
-  padding-left: 12px;
-  padding-right: 12px;
-  visibility: hidden;
-  white-space: nowrap;
-  width: -webkit-max-content;
-  width: -moz-max-content;
-  width: max-content;
-}
-
 .emotion-7 {
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -13223,6 +13206,23 @@ exports[`select widget from a nested oneOf of constants without a type 1`] = `
   margin: 0;
   border: 0;
   vertical-align: top;
+}
+
+.emotion-7::after {
+  box-sizing: content-box;
+  content: attr(data-rjsf-select-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 12px;
+  padding-right: 12px;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
 }
 
 .emotion-8 {
@@ -13578,6 +13578,22 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-10:focus::-ms-input-
   visibility: visible;
 }
 
+.emotion-16 {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  vertical-align: top;
+}
+
 .emotion-24 {
   margin-top: 24px;
 }
@@ -13726,10 +13742,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-10:focus::-ms-input-
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-6"
-                      data-label="region"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-7"
+                        data-rjsf-select-label="region"
                       >
                         <div
                           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-8"
@@ -13794,7 +13810,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-10:focus::-ms-input-
                         class="MuiFormControl-root MuiFormControl-fullWidth emotion-0"
                       >
                         <div
-                          class="MuiFormControl-root MuiTextField-root emotion-7"
+                          class="MuiFormControl-root MuiTextField-root emotion-16"
                         >
                           <div
                             class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-8"
@@ -27081,9 +27097,25 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-18:focus::-ms-input-
   margin-bottom: 16px;
 }
 
-.emotion-129::after {
+.emotion-130 {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  vertical-align: top;
+}
+
+.emotion-130::after {
   box-sizing: content-box;
-  content: attr(data-label);
+  content: attr(data-rjsf-select-label);
   -webkit-flex-shrink: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
@@ -28272,10 +28304,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
-                      data-label="optionalObjectWithOneofs"
                     >
                       <div
-                        class="MuiFormControl-root MuiTextField-root emotion-15"
+                        class="MuiFormControl-root MuiTextField-root emotion-130"
+                        data-rjsf-select-label="optionalObjectWithOneofs"
                       >
                         <div
                           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-131"
@@ -28419,10 +28451,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
-                      data-label="optionalArrayWithAnyofs"
                     >
                       <div
-                        class="MuiFormControl-root MuiTextField-root emotion-15"
+                        class="MuiFormControl-root MuiTextField-root emotion-130"
+                        data-rjsf-select-label="optionalArrayWithAnyofs"
                       >
                         <div
                           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-131"
@@ -29084,9 +29116,25 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-18:focus::-ms-input-
   margin-bottom: 16px;
 }
 
-.emotion-129::after {
+.emotion-130 {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  vertical-align: top;
+}
+
+.emotion-130::after {
   box-sizing: content-box;
-  content: attr(data-label);
+  content: attr(data-rjsf-select-label);
   -webkit-flex-shrink: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
@@ -30284,10 +30332,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
-                      data-label="optionalObjectWithOneofs"
                     >
                       <div
-                        class="MuiFormControl-root MuiTextField-root emotion-15"
+                        class="MuiFormControl-root MuiTextField-root emotion-130"
+                        data-rjsf-select-label="optionalObjectWithOneofs"
                       >
                         <div
                           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-disabled MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-131"
@@ -30432,10 +30480,10 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
-                      data-label="optionalArrayWithAnyofs"
                     >
                       <div
-                        class="MuiFormControl-root MuiTextField-root emotion-15"
+                        class="MuiFormControl-root MuiTextField-root emotion-130"
+                        data-rjsf-select-label="optionalArrayWithAnyofs"
                       >
                         <div
                           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-disabled MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-outlined emotion-131"

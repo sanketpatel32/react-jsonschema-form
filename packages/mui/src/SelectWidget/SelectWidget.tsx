@@ -1,3 +1,4 @@
+import { useContext } from 'react';
 import type { ChangeEvent } from 'react';
 import Box from '@mui/material/Box';
 import type { InputLabelProps as MuiInputLabelProps } from '@mui/material/InputLabel';
@@ -32,7 +33,9 @@ import type {
   WidgetProps,
 } from '@rjsf/utils';
 
+import MeasureSelectLabelContext from '../measureSelectLabelContext.ts';
 import {
+  computeSxProps,
   describeByHelperText,
   getMuiProps,
   helperTextSlot,
@@ -42,6 +45,22 @@ import {
   resolveSlotProps,
   withoutDisabled,
 } from '../util.ts';
+
+// MUI sizes a select from its options, while its absolutely positioned label adds no intrinsic width. This zero-height
+// pseudo flex item gives the column that width without adding an element or changing its height.
+const measureSelectLabelSx = {
+  '&::after': {
+    boxSizing: 'content-box',
+    content: 'attr(data-rjsf-select-label)',
+    flexShrink: 0,
+    height: 0,
+    overflow: 'hidden',
+    px: '12px',
+    visibility: 'hidden',
+    whiteSpace: 'nowrap',
+    width: 'max-content',
+  },
+} as const;
 
 /** Properties available for the `rjsfSlotProps` target of the SelectWidget. */
 export interface SelectWidgetMuiProps extends GenericObjectType {
@@ -143,6 +162,7 @@ export default function SelectWidget<
     ...textFieldProps
   } = props;
   const hideLabel = !widgetDrawsLabel<T, S, F>(props);
+  const measureSelectLabel = useContext(MeasureSelectLabelContext);
   const { enumOptions, enumDisabled, emptyValue: optEmptyVal, optgroups } = options;
   const optionValueFormat = getOptionValueFormat(options);
   const domValues = enumOptionsDomValues<S>(enumOptions, optionValueFormat);
@@ -211,6 +231,12 @@ export default function SelectWidget<
   const showPlaceholder =
     Boolean(placeholder) && !textFieldLabel && selectedValue.length === 0 && !(displayEmpty && renderValue);
   const showPlaceholderOption = !isMultiple && schema.default === undefined;
+  const requiredMarker = templateMarksRequired<T, S, F>(props);
+  const measuredRequired = 'required' in textFieldOverrides ? Boolean(textFieldOverrides.required) : requiredMarker;
+  const labelMeasure =
+    measureSelectLabel && typeof textFieldLabel === 'string' && textFieldLabel
+      ? `${textFieldLabel}${measuredRequired ? '\u2009*' : ''}`
+      : undefined;
   logUnsupportedDefaultForEnum<S>(id, schema, enumOptions, isMultiple);
 
   function renderOption(option: IndexedEnumOptionType<S>) {
@@ -229,12 +255,18 @@ export default function SelectWidget<
         label={ownLabel}
         // `undefined` rather than `false`, which would override a theme's own default
         hiddenLabel={!textFieldLabel || undefined}
-        required={templateMarksRequired<T, S, F>(props)}
+        required={requiredMarker}
         autoFocus={autofocus}
         autoComplete={autocomplete}
         placeholder={placeholder}
         error={hasWidgetErrors<T, S, F>(props)}
         {...textFieldOverrides}
+        {...(labelMeasure
+          ? {
+              'data-rjsf-select-label': labelMeasure,
+              sx: computeSxProps<TextFieldProps>(measureSelectLabelSx, textFieldOverrides),
+            }
+          : {})}
         select // Apply this and the following props after the potential overrides defined in textFieldProps
         value={selectedValue}
         disabled={locked}

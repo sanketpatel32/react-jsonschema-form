@@ -9,6 +9,7 @@ import type {
   Theme,
   TypographyProps,
 } from '@mui/material';
+import type { TextFieldProps } from '@mui/material/TextField';
 import { isObject, partId } from '@rjsf/utils';
 import type {
   FormContextType,
@@ -112,10 +113,17 @@ export function computeSxProps<MuiProps extends GridProps>(
   muiProps: MuiProps & { sx: SxArray },
 ): MuiProps['sx'] | MuiProps['sx'][];
 export function computeSxProps<
-  MuiProps extends BoxProps | FormControlProps | FormHelperTextProps | PaperProps | TypographyProps,
+  MuiProps extends BoxProps | FormControlProps | FormHelperTextProps | PaperProps | TextFieldProps | TypographyProps,
 >(sxProps: SxProps<Theme>, muiProps?: MuiProps): MuiProps['sx'];
 export function computeSxProps<
-  MuiProps extends BoxProps | FormControlProps | FormHelperTextProps | GridProps | PaperProps | TypographyProps,
+  MuiProps extends
+    | BoxProps
+    | FormControlProps
+    | FormHelperTextProps
+    | GridProps
+    | PaperProps
+    | TextFieldProps
+    | TypographyProps,
 >(sxProps: SxProps<Theme>, muiProps?: MuiProps): MuiProps['sx'] | MuiProps['sx'][] {
   const sx: SxProps<Theme> | undefined = muiProps?.sx;
   if (sx === undefined) {

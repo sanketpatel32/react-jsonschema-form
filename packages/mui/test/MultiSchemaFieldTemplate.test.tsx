@@ -17,6 +17,7 @@ describe('MultiSchemaFieldTemplate', () => {
             schema={{ type: 'number' }}
             registry={registry}
             label='Choose the best possible option'
+            required
             value={0}
             options={{ enumOptions: [{ label: 'Option A', value: 0 }] }}
             onChange={vi.fn()}
@@ -30,8 +31,8 @@ describe('MultiSchemaFieldTemplate', () => {
       />,
     );
 
-    const formControl = container.querySelector('.MuiFormControl-root');
-    expect(formControl).toHaveAttribute('data-label', 'Choose the best possible option');
+    const formControl = container.querySelector('.MuiTextField-root');
+    expect(formControl).toHaveAttribute('data-rjsf-select-label', 'Choose the best possible option\u2009*');
     const measure = formControl && getComputedStyle(formControl, '::after');
     expect(measure?.height).toBe('0px');
     expect(measure?.overflow).toBe('hidden');
