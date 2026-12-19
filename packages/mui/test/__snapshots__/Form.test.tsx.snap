@@ -13192,6 +13192,28 @@ exports[`select widget from a nested oneOf of constants without a type 1`] = `
   margin-bottom: 16px;
 }
 
+.emotion-6::after {
+  box-sizing: content-box;
+  content: attr(data-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-family: "Roboto","Helvetica","Arial",sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
 .emotion-7 {
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -13709,6 +13731,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-10:focus::-ms-input-
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-6"
+                      data-label="region"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-7"
@@ -27063,6 +27086,28 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-18:focus::-ms-input-
   margin-bottom: 16px;
 }
 
+.emotion-129::after {
+  box-sizing: content-box;
+  content: attr(data-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-family: "Roboto","Helvetica","Arial",sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
 .emotion-131 {
   color: rgba(0, 0, 0, 0.6);
   font-family: "Roboto","Helvetica","Arial",sans-serif;
@@ -28237,6 +28282,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
+                      data-label="optionalObjectWithOneofs"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-15"
@@ -28383,6 +28429,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
+                      data-label="optionalArrayWithAnyofs"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-15"
@@ -29047,6 +29094,28 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-18:focus::-ms-input-
   margin-bottom: 16px;
 }
 
+.emotion-129::after {
+  box-sizing: content-box;
+  content: attr(data-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-family: "Roboto","Helvetica","Arial",sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
 .emotion-131 {
   color: rgba(0, 0, 0, 0.6);
   font-family: "Roboto","Helvetica","Arial",sans-serif;
@@ -30230,6 +30299,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
+                      data-label="optionalObjectWithOneofs"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-15"
@@ -30377,6 +30447,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-133:focus::-ms-input
                   >
                     <div
                       class="MuiFormControl-root MuiFormControl-fullWidth emotion-129"
+                      data-label="optionalArrayWithAnyofs"
                     >
                       <div
                         class="MuiFormControl-root MuiTextField-root emotion-15"

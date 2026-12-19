@@ -2,15 +2,28 @@ import { getTestRegistry } from '@rjsf/core/testing';
 import { render } from '@testing-library/react';
 
 import MultiSchemaFieldTemplate from '../src/MultiSchemaFieldTemplate/MultiSchemaFieldTemplate.tsx';
+import SelectWidget from '../src/SelectWidget/index.ts';
 
 const registry = getTestRegistry({});
 
 describe('MultiSchemaFieldTemplate', () => {
   test("lays out a zero-height copy of the selector's label to give the row its width", () => {
-    const Selector = (_props: { label: string }) => <select aria-label='Option' />;
     const { container } = render(
       <MultiSchemaFieldTemplate
-        selector={<Selector label='Choose the best possible option' />}
+        selector={
+          <SelectWidget
+            id='selector'
+            name='selector'
+            schema={{ type: 'number' }}
+            registry={registry}
+            label='Choose the best possible option'
+            value={0}
+            options={{ enumOptions: [{ label: 'Option A', value: 0 }] }}
+            onChange={vi.fn()}
+            onBlur={vi.fn()}
+            onFocus={vi.fn()}
+          />
+        }
         optionSchemaField={<span>option</span>}
         schema={{}}
         registry={registry}
@@ -18,15 +31,13 @@ describe('MultiSchemaFieldTemplate', () => {
     );
 
     const formControl = container.querySelector('.MuiFormControl-root');
-    const measure = [...(formControl?.children ?? [])].find((child) => child.tagName === 'SPAN');
-    expect(measure).toHaveTextContent('Choose the best possible option');
-    expect(measure).toHaveStyle({
-      height: '0px',
-      overflow: 'hidden',
-      visibility: 'hidden',
-      whiteSpace: 'nowrap',
-      width: 'max-content',
-    });
+    expect(formControl).toHaveAttribute('data-label', 'Choose the best possible option');
+    const measure = formControl && getComputedStyle(formControl, '::after');
+    expect(measure?.height).toBe('0px');
+    expect(measure?.overflow).toBe('hidden');
+    expect(measure?.visibility).toBe('hidden');
+    expect(measure?.whiteSpace).toBe('nowrap');
+    expect(measure?.width).toBe('max-content');
   });
 
   // `MultiSchemaField` gives it no selector while an optional field has no data yet (#5401)

@@ -17367,6 +17367,28 @@ exports[`object fields > pure anyOf union, with no frame of its own beside the o
   margin-bottom: 16px;
 }
 
+.emotion-2::after {
+  box-sizing: content-box;
+  content: attr(data-label);
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  height: 0;
+  overflow: hidden;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-family: "Roboto","Helvetica","Arial",sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  visibility: hidden;
+  white-space: nowrap;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
 .emotion-3 {
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -18111,6 +18133,7 @@ label[data-shrink=false]+.MuiInputBase-formControl .emotion-22:focus::-ms-input-
         >
           <div
             class="MuiFormControl-root MuiFormControl-fullWidth emotion-2"
+            data-label="Pet"
           >
             <div
               class="MuiFormControl-root MuiTextField-root emotion-3"
